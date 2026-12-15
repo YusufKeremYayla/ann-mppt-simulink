@@ -1,0 +1,8 @@
+# MATLAB autosave
+*.asv
+*.autosave
+
+# Simulink cache
+slprj/
+*.slxc
+*.mexw64
